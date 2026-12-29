@@ -11,22 +11,28 @@ These images are intended to be used while [Fullstaq] and [Hongli Lai] haven't b
 Pull it directly from the quay.io registry:
 
 ```sh
-docker pull quay.io/evl.ms/fullstaq-ruby:4.0-jemalloc-slim
+docker pull quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-slim
 ```
 
 Or use as base image in your `Dockerfile`:
 
 ```docker
-ARG RUBY_VERSION=4.0.10-jemalloc
+ARG RUBY_VERSION=4.1.0-jemalloc
 
 FROM quay.io/evl.ms/fullstaq-ruby:${RUBY_VERSION}-slim
 ```
 
 ## Flavors
 
-Ruby 4.0.10, 3.4.13 and 3.3.14 with jemalloc are available. Images are built on top of Debian 12 (bookworm) and 13 (trixie):
+Ruby 4.1.0, 4.0.10, 3.4.13 and 3.3.14 with jemalloc are available. Images are built on top of Debian 12 (bookworm) and 13 (trixie):
 
 ```sh
+# 4.1:
+docker pull quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc-trixie-slim
+docker pull quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc-trixie
+docker pull quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc-bookworm-slim
+docker pull quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc-bookworm
+
 # 4.0:
 docker pull quay.io/evl.ms/fullstaq-ruby:4.0.10-jemalloc-trixie-slim
 docker pull quay.io/evl.ms/fullstaq-ruby:4.0.10-jemalloc-trixie
@@ -52,6 +58,8 @@ Latest patch versions for Ruby 3.4 on Debian 12 (bookworm) are also aliased with
 docker pull quay.io/evl.ms/fullstaq-ruby:3.4-jemalloc-slim   # Same as quay.io/evl.ms/fullstaq-ruby:3.4.13-jemalloc-bookworm-slim
 docker pull quay.io/evl.ms/fullstaq-ruby:3.4-jemalloc        # Same as quay.io/evl.ms/fullstaq-ruby:3.4.13-jemalloc-bookworm
 ```
+
+For Ruby 4.0 and 4.1, short aliases for latest patch versions are made against Debian 13 (trixie): `4.1.0-jemalloc-trixie → 4.1-jemalloc`
 
 ## Details
 
