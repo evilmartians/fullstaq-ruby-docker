@@ -17,6 +17,38 @@ jobs:
       matrix:
         include:
 
+          # 4.1.0 on Debian 13
+          - ruby-version:   "4.1.0"
+            ruby-variant:   "jemalloc"
+            debian-image:   "trixie"
+            debian-version: "13"
+            aliases: |
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc
+              quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-trixie
+          - ruby-version:   "4.1.0"
+            ruby-variant:   "jemalloc"
+            debian-image:   "trixie-slim"
+            debian-version: "13"
+            aliases: |
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-slim
+              quay.io/evl.ms/fullstaq-ruby:4.1.0-jemalloc-slim
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-trixie-slim
+
+          # 4.1.0 on Debian 12
+          - ruby-version:   "4.1.0"
+            ruby-variant:   "jemalloc"
+            debian-image:   "bookworm"
+            debian-version: "12"
+            aliases: |
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-bookworm
+          - ruby-version:   "4.1.0"
+            ruby-variant:   "jemalloc"
+            debian-image:   "bookworm-slim"
+            debian-version: "12"
+            aliases: |
+              quay.io/evl.ms/fullstaq-ruby:4.1-jemalloc-bookworm-slim
+
           # 4.0.10 on Debian 13
           - ruby-version:   "4.0.10"
             ruby-variant:   "jemalloc"
