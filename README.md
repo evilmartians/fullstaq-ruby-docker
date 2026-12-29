@@ -59,6 +59,8 @@ docker pull quay.io/evl.ms/fullstaq-ruby:3.4-jemalloc-slim   # Same as quay.io/e
 docker pull quay.io/evl.ms/fullstaq-ruby:3.4-jemalloc        # Same as quay.io/evl.ms/fullstaq-ruby:3.4.13-jemalloc-bookworm
 ```
 
+For Ruby 4.0 and 4.1, short aliases for latest patch versions are made against Debian 13 (trixie): `4.1.0-jemalloc-trixie → 4.1-jemalloc`
+
 ## Details
 
 Ruby is installed from official APT package repository. Rbenv isn't used.
